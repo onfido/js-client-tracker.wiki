@@ -1,1 +1,1 @@
-Welcome to the js-client-tracker wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the js-client-tracker wiki!
